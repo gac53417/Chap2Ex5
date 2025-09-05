@@ -8,8 +8,12 @@
 using namespace std;
 int main()
 {
-	int number = 50;
-	int number2 = 100;
+	int number;
+	int number2;
+	cout << "Please enter your first number" << endl;
+	cin >> number;
+	cout << "Please enter your second number" << endl;
+	cin >> number2;
 	int sum = number + number2;
 
 	cout << "The sum of " << number << "and" << number2 << "is" << sum;
